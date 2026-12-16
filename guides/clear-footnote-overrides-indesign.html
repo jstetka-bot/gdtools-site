@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Clear Local Overrides (+) in All Adobe InDesign Footnotes — GD Tools</title>
+  <meta name="description" content="Learn how to find and remove stubborn local formatting overrides (+) across all footnotes in an Adobe InDesign document without manual clicking.">
+  <link rel="canonical" href="https://gdtoolsplugins.com/guides/clear-footnote-overrides-indesign.html">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../index.html">
+        <span class="brand-badge">GD TOOLS</span>
+        <span>InDesign Automation</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../footnote-formatter-pro.html">Footnote Formatter Pro</a>
+        <a href="../terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-body">
+      <span class="eyebrow">Adobe InDesign Typesetting Guide</span>
+      <h1>How to Clear Local Overrides (+) in All Adobe InDesign Footnotes</h1>
+      <p class="lead">When placing a Microsoft Word or RTF manuscript into Adobe InDesign, footnote text almost always arrives with hidden local overrides marked by a plus sign (<code>+</code>) next to the paragraph style name.</p>
+
+      <h2>Why InDesign Footnote Overrides Are Difficult to Clean Manually</h2>
+      <p>Unlike main body text—where you can press <code>Ctrl+A</code> (or <code>Cmd+A</code>) to select an entire story and click <em>Clear Overrides</em>—Adobe InDesign isolates every footnote in its own separate text container inside the footnote area. Selecting all text in the main frame does not select footnote text.</p>
+      <p>In a 300-page academic book or legal volume with 400 footnotes, clicking into each note individually to clear overrides can easily waste hours and introduce human error.</p>
+
+      <h2>Method 1: Using InDesign Find/Change (Built-in Workaround)</h2>
+      <p>If you only want to strip overrides using built-in tools without installing a plugin:</p>
+      <ol>
+        <li>Open <strong>Edit &gt; Find/Change</strong> (<code>Ctrl+F</code> / <code>Cmd+F</code>).</li>
+        <li>Set <strong>Search</strong> to <em>Document</em> and make sure the <strong>Include Footnotes</strong> icon is enabled at the bottom of the dialog.</li>
+        <li>Leave <em>Find what</em> and <em>Change to</em> blank.</li>
+        <li>Under <strong>Find Format</strong>, select your footnote paragraph style.</li>
+        <li>Under <strong>Change Format</strong>, select the same paragraph style again, then click <strong>Change All</strong>.</li>
+      </ol>
+      <p>While effective for simple cases, Find/Change requires reconfiguring formats every time you switch styles or want to preview exactly how many overridden paragraphs exist beforehand.</p>
+
+      <h2>Method 2: One-Click Cleanup with Footnote Formatter Pro</h2>
+      <p><strong>Footnote Formatter Pro for Adobe InDesign</strong> automates the entire audit and cleanup directly from a compact UXP panel:</p>
+      <ul>
+        <li>Click <strong>Count Footnotes</strong> to immediately see how many footnote paragraphs currently have a <code>+</code> override.</li>
+        <li>Select your target paragraph style (including nested style groups) and keep <strong>Clear local overrides (+)</strong> checked.</li>
+        <li>Click <strong>Preview</strong> to verify the exact number of paragraphs that will change, then click <strong>Apply Style</strong>.</li>
+      </ul>
+
+      <div class="cta-banner">
+        <h3>Format Every Footnote in Seconds</h3>
+        <p>Save hours of repetitive editorial cleanup in Adobe InDesign. Available on Adobe Exchange for a one-time €4.90 perpetual license.</p>
+        <a class="btn btn-primary" href="../footnote-formatter-pro.html">Discover Footnote Formatter Pro</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 GD Tools • gdtoolsplugins.com</div>
+      <div><a href="../index.html">Home</a> · <a href="../footnote-formatter-pro.html">Footnote Formatter Pro</a></div>
+    </div>
+  </footer>
+</body>
+</html>
