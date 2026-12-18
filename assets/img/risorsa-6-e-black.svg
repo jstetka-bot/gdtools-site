@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_2" data-name="Livello 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135.6 145.82">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: #e30613;
+        font-family: ITCAvantGardeLTExtraBold, 'ITC Avant Garde LT Extra Bold';
+        font-size: 40.93px;
+      }
+
+      .cls-4 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.01em;
+      }
+    </style>
+  </defs>
+  <g id="Livello_1-2" data-name="Livello 1">
+    <text class="cls-3" transform="translate(0 35.61)"><tspan class="cls-2"><tspan x="0" y="0">feel</tspan></tspan><tspan class="cls-2" x="0" y="33.04">f</tspan><tspan class="cls-5" x="12.44" y="33.04">r</tspan><tspan class="cls-2" x="26.73" y="33.04">ee</tspan><tspan class="cls-4"><tspan x="0" y="66.08">to</tspan></tspan><tspan class="cls-4" x="0" y="99.12">c</tspan><tspan class="cls-6" x="26.28" y="99.12">r</tspan><tspan class="cls-2" x="40.56" y="99.12">e</tspan><tspan class="cls-1" x="66.59" y="99.12">a</tspan><tspan class="cls-2" x="95.2" y="99.12">te</tspan></text>
+  </g>
+</svg>

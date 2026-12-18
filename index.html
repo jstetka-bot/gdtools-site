@@ -3,199 +3,87 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23780732'/%3E%3C/svg%3E" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <meta name="theme-color" content="#780732" />
-  <link rel="stylesheet" href="style.css" />
-  <title>GDTOOLS — Professional Adobe InDesign UXP Plugins</title>
-  <meta name="description" content="Automate complex book typesetting and editorial workflows in Adobe InDesign. Discover Footnote Formatter Pro by GDTOOLS — 1-click batch footnote formatting with single-step Undo." />
-  <link rel="canonical" href="https://gdtoolsplugins.com/" />
+  <title>BE CREATIVE BE FREE — Coming Soon</title>
+  <meta name="description" content="Be Creative Be Free. Urban, graffiti, skate, hip hop. Take the first step, create without fear of judgment, live free." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/risorsa-4-badge.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="GDTOOLS Home">
-        <img src="assets/logo-gdtools.png" alt="GDTOOLS Graphic Design Tools Logo" class="brand-logo" />
-        <div class="brand-text">
-          <span class="brand-name">GDTOOLS</span>
-          <span class="brand-tagline">Adobe InDesign Automation</span>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="page-stack">
+    <!-- Single Centered Column Block -->
+    <main class="center-block">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Work in Progress // Coming Soon</span>
+      </div>
+
+      <div class="center-logo-wrap" align="center">
+        <a href="#" aria-label="Be Creative Be Free Home">
+          <img src="assets/img/risorsa-1-logo.svg" alt="Be Creative Be Free Logo" width="520" />
+        </a>
+      </div>
+
+      <span class="kicker-tag">Urban // Graffiti // Skate // Hip Hop</span>
+
+      <h1 class="hero-title">
+        Take the first step.<br />
+        <span class="highlight-black">Create without fear.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Pure joy in expressing yourself, free from judgment and hesitation.
+        We are building an open space for everyone who lives street culture, art, and raw creativity as a way of life.
+      </p>
+    </main>
+
+    <!-- Full-Width Horizontal Urban / Skate Strip -->
+    <section class="urban-strip-wrapper" aria-label="Urban Graffiti Strip">
+      <div class="urban-strip-media">
+        <img src="assets/img/urban-mural.jpg" alt="Be Creative Be Free Urban Graffiti Wall" />
+        <div class="urban-strip-overlay">
+          <span class="stencil-badge">SKATE // GRAFFITI // HIP HOP // URBAN</span>
+          <span class="stencil-quote">BE CREATIVE. BE FREE.</span>
         </div>
-      </a>
-      <nav class="site-nav" aria-label="Main Navigation">
-        <a href="index.html">Home</a>
-        <a href="footnote-formatter-pro.html">Footnote Formatter Pro</a>
-        <a href="index.html#suite">Plugin Suite</a>
-        <a href="terms.html">Terms</a>
+      </div>
+    </section>
+
+    <!-- Full-Width White Notify Block (100% Width) -->
+    <section class="notify-fullwidth" aria-labelledby="notify-heading">
+      <div class="notify-inner">
+        <h2 id="notify-heading">Stay tuned for the drop</h2>
+        <p>
+          Drop your email to be the first to know when we go live. No noise, just real energy.
+        </p>
+        <form class="notify-form" id="notifyForm">
+          <input
+            type="email"
+            id="notifyEmail"
+            class="notify-input"
+            placeholder="Enter your email..."
+            required
+            aria-label="Email address"
+          />
+          <button type="submit" class="notify-btn">Notify Me</button>
+        </form>
+        <div id="notifyFeedback" class="notify-feedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <div>© 2026 BE CREATIVE BE FREE — ALL RIGHTS RESERVED.</div>
+      <nav class="footer-links" aria-label="Quick links">
+        <a href="mailto:info@becreativebefree.com">Contact</a>
+        <a href="#notifyForm">Updates</a>
       </nav>
-    </div>
-  </header>
+    </footer>
+  </div>
 
-  <main>
-    <section id="featured-plugin" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="plugin-badge-row">
-            <img src="assets/logo-ffp.png" alt="Footnote Formatter Pro Logo" class="plugin-icon" />
-            <span class="badge">UXP Plugin for Adobe InDesign 2026</span>
-          </div>
-          <h1>Footnote Formatter Pro</h1>
-          <p class="hero-subtitle">
-            Format every footnote across your entire Adobe InDesign document in <strong>1 click</strong>. Strip local overrides cleanly and reverse any change with a single Undo.
-          </p>
-
-          <ul class="key-points">
-            <li><strong>1-Click Batch Formatting:</strong> Apply any Paragraph Style to all footnotes at once.</li>
-            <li><strong>Clear Local Overrides (+):</strong> Clean up inconsistent manual formatting automatically.</li>
-            <li><strong>Full Single-Step Undo:</strong> Safely test styles and revert in one <code>Ctrl+Z</code> / <code>Cmd+Z</code>.</li>
-          </ul>
-
-          <div class="cta-group">
-            <a href="https://exchange.adobe.com/apps/cc/61bfc074" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Get it on Adobe Exchange — €4.90
-            </a>
-            <a href="footnote-formatter-pro.html" class="btn btn-secondary">
-              User Manual &amp; FAQ
-            </a>
-          </div>
-          <p class="license-note">Perpetual license &bull; One-time purchase &bull; Instant Creative Cloud installation</p>
-        </div>
-
-        <div class="hero-media">
-          <div class="video-frame">
-            <video
-              src="assets/promo-ffp.mp4"
-              poster="assets/screen-workspace.jpg"
-              controls
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-            >
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <div class="video-caption">
-            <span>Quick workflow demo &bull; Native UXP Panel</span>
-            <span class="compat-tag">Compatible with Adobe InDesign</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="showcase-section">
-      <div class="container showcase-grid">
-        <div class="showcase-text">
-          <span class="eyebrow">Native UXP Interface</span>
-          <h2>Designed for Speed &amp; Visual Clarity</h2>
-          <p>
-            No nested dialogs or risky Find/Change scripts. Open <strong>Footnote Formatter Pro</strong> directly inside your Adobe InDesign workspace, pick your target Paragraph Style, preview the result, and apply across the entire document.
-          </p>
-          <div class="mini-specs">
-            <div><strong>Refresh Styles</strong><span>Syncs active document styles instantly</span></div>
-            <div><strong>Count Footnotes</strong><span>Audits total notes before editing</span></div>
-            <div><strong>Preview Mode</strong><span>Inspect changes before committing</span></div>
-            <div><strong>Apply Style</strong><span>Batch-formats every note in &lt; 1s</span></div>
-          </div>
-        </div>
-        <div class="showcase-images">
-          <figure class="shot-card">
-            <img src="assets/panel-plugins.jpg" alt="Adobe InDesign Plug-in Launcher showing Footnote Formatter Pro" />
-            <figcaption>1. Launch from Plug-in Panel</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/panel-ffp.jpg" alt="Footnote Formatter Pro UXP Control Panel" />
-            <figcaption>2. Select Style &amp; Apply</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="features-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Built for Book Typesetters &amp; Editorial Designers</h2>
-          <p>Eliminate repetitive manual footnote cleanup on long manuscripts, academic volumes, and multi-chapter layouts.</p>
-        </div>
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-step">01</div>
-            <h3>Scan &amp; Count Footnotes</h3>
-            <p>Instantly detect all paragraph styles in your active document and count total footnotes before making a single edit.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-step">02</div>
-            <h3>Preview Before Applying</h3>
-            <p>Verify your target Paragraph Style and override cleanup settings so your typography stays completely predictable.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-step">03</div>
-            <h3>Clean Batch Execution</h3>
-            <p>Apply consistent leading, indents, and font rules across hundreds of footnotes in under a second with single-step Undo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="suite" class="suite-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>The GDTOOLS Plugin Suite</h2>
-          <p>Focused, lightweight tools engineered to solve real production bottlenecks in Adobe InDesign.</p>
-        </div>
-
-        <div class="suite-grid">
-          <article class="product-card active-product">
-            <div class="product-top">
-              <img src="assets/logo-ffp.png" alt="Footnote Formatter Pro Logo" class="card-icon" />
-              <span class="status-pill status-live">Available Now</span>
-            </div>
-            <h3>Footnote Formatter Pro</h3>
-            <p>Batch-format all footnotes, strip local overrides, and keep full single-step Undo control inside a clean native UXP panel.</p>
-            <div class="product-meta">
-              <span class="price">€4.90 <small>Perpetual</small></span>
-              <a href="https://exchange.adobe.com/apps/cc/61bfc074" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Adobe Exchange &rarr;</a>
-            </div>
-          </article>
-
-          <article class="product-card upcoming-product">
-            <div class="product-top">
-              <div class="placeholder-icon">IP</div>
-              <span class="status-pill status-soon">In Development</span>
-            </div>
-            <h3>Imposer Pro</h3>
-            <p>Fast booklet and multi-up sheet imposition directly inside InDesign with live numbered box preview, bleed, and crop marks.</p>
-            <div class="product-meta">
-              <span class="price muted">Coming Soon</span>
-              <span class="btn btn-disabled btn-sm">In Testing</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <img src="assets/logo-gdtools.png" alt="GDTOOLS" class="footer-logo" />
-          <div>
-            <strong>GDTOOLS</strong><br />
-            <span>Graphic Design &amp; Typesetting Automation</span>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="footnote-formatter-pro.html">Footnote Formatter Pro</a>
-          <a href="terms.html">Terms of Service</a>
-          <a href="sitemap.xml">Sitemap</a>
-        </div>
-      </div>
-      <div class="footer-copy">
-        &copy; 2026 GDTOOLS. All rights reserved. Adobe and Adobe InDesign are trademarks of Adobe Inc.
-      </div>
-    </div>
-  </footer>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
