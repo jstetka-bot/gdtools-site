@@ -185,7 +185,7 @@ html, body {
 }
 
 /* ==========================================================================
-   HORIZONTAL URBAN MURAL STRIP (100% Width)
+   FULL-WIDTH HORIZONTAL URBAN CAROUSEL (Slide left, sticker centered)
    ========================================================================== */
 .urban-strip-wrapper {
   position: relative;
@@ -196,35 +196,48 @@ html, body {
   overflow: hidden;
 }
 
-.urban-strip-media {
+.urban-carousel {
   position: relative;
   width: 100%;
-  height: clamp(220px, 32vw, 390px);
+  height: clamp(240px, 34vw, 420px);
+  overflow: hidden;
+  background-color: var(--brand-black);
+}
+
+.urban-carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.urban-slide {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
 }
 
-.urban-strip-media img {
+.urban-slide img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
   display: block;
-  filter: contrast(1.08) saturate(1.15);
-  transition: transform 6s ease;
-}
-
-.urban-strip-wrapper:hover .urban-strip-media img {
-  transform: scale(1.03);
 }
 
 .urban-strip-overlay {
   position: absolute;
   inset: 0;
+  pointer-events: none;
   background: linear-gradient(
     90deg,
-    rgba(10, 10, 10, 0.72) 0%,
-    rgba(10, 10, 10, 0.15) 45%,
-    rgba(10, 10, 10, 0.65) 100%
+    rgba(10, 10, 10, 0.55) 0%,
+    rgba(10, 10, 10, 0.0) 40%,
+    rgba(10, 10, 10, 0.0) 60%,
+    rgba(10, 10, 10, 0.55) 100%
   );
   display: flex;
   align-items: flex-end;
@@ -255,6 +268,65 @@ html, body {
   background: var(--brand-red);
   padding: 0.35rem 0.9rem;
   border: 2px solid var(--brand-black);
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--brand-white);
+  background: rgba(10, 10, 10, 0.72);
+  color: var(--brand-white);
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-arrow:hover {
+  background: var(--brand-red);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.carousel-arrow.prev {
+  left: 16px;
+}
+
+.carousel-arrow.next {
+  right: 16px;
+}
+
+.carousel-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  display: flex;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--brand-white);
+  background: rgba(10, 10, 10, 0.65);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.carousel-dot.active {
+  background: var(--brand-white);
+  transform: scale(1.2);
 }
 
 /* ==========================================================================
@@ -408,6 +480,12 @@ html, body {
 
   .urban-strip-overlay {
     padding: 1rem;
+  }
+
+  .carousel-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
   }
 
   .notify-fullwidth {

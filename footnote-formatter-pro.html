@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#780732" />
   <link rel="stylesheet" href="style.css" />
   <title>Footnote Formatter Pro — User Manual, Workflow &amp; FAQ | GDTOOLS</title>
-  <meta name="description" content="Complete user manual, workflow overview, and FAQ for Footnote Formatter Pro — the Adobe InDesign UXP plugin by GDTOOLS." />
+  <meta name="description" content="Complete manual, workflow, and FAQ for Footnote Formatter Pro: batch-format Adobe InDesign footnotes, clear local overrides (+), and undo in 1 step." />
   <link rel="canonical" href="https://gdtoolsplugins.com/footnote-formatter-pro.html" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -21,6 +21,86 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+  </script>
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="GDTOOLS" />
+  <meta property="og:title" content="Footnote Formatter Pro — Adobe InDesign UXP Plugin | GDTOOLS" />
+  <meta property="og:description" content="User manual, workflow, specs, and FAQ for Footnote Formatter Pro (€4.90 perpetual license on Adobe Exchange)." />
+  <meta property="og:url" content="https://gdtoolsplugins.com/footnote-formatter-pro.html" />
+  <meta property="og:image" content="https://gdtoolsplugins.com/assets/panel-ffp.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Footnote Formatter Pro",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Windows, macOS",
+    "softwareRequirements": "Adobe InDesign 2026 (UXP)",
+    "url": "https://gdtoolsplugins.com/footnote-formatter-pro.html",
+    "image": "https://gdtoolsplugins.com/assets/logo-ffp.png",
+    "publisher": {
+      "@type": "Organization",
+      "name": "GDTOOLS",
+      "url": "https://gdtoolsplugins.com/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "4.90",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "url": "https://exchange.adobe.com/apps/cc/61bfc074"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I undo the batch formatting if I pick the wrong style?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every batch run is wrapped in a single Adobe InDesign history transaction. Pressing Ctrl+Z (Windows) or Cmd+Z (macOS) once restores every footnote to its exact prior state."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it support nested Paragraph Style groups?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Footnote Formatter Pro automatically scans both root-level Paragraph Styles and styles organized inside folders or groups."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this a subscription or a one-time purchase?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a €4.90 perpetual license sold directly through Adobe Exchange, linked to your Adobe ID for instant installation via Creative Cloud."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I remove local overrides (+) from all InDesign footnotes without resetting paragraph styles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Select your target Paragraph Style in Footnote Formatter Pro, keep Clear local overrides (+) enabled, and click Apply Style. The plugin updates every footnote across the document in one pass while removing stray manual formatting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Footnote Formatter Pro a native UXP plugin or an ExtendScript (.jsx) file?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a modern native Adobe UXP plugin built for Adobe InDesign 2026. You install it once via Creative Cloud / Adobe Exchange and dock its panel inside your workspace."
+        }
+      }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -95,6 +175,14 @@
             <article class="faq-item">
               <h3>Is this a subscription or a one-time purchase?</h3>
               <p>It is a €4.90 perpetual license sold directly through Adobe Exchange, linked to your Adobe ID for instant installation via Creative Cloud.</p>
+            </article>
+            <article class="faq-item">
+              <h3>How do I remove local overrides (+) from all InDesign footnotes without resetting paragraph styles?</h3>
+              <p>Select your target Paragraph Style in Footnote Formatter Pro, keep <em>Clear local overrides (+)</em> enabled, and click <em>Apply Style</em>. The plugin updates every footnote across the document in one pass while removing stray manual formatting.</p>
+            </article>
+            <article class="faq-item">
+              <h3>Is Footnote Formatter Pro a native UXP plugin or an ExtendScript (.jsx) file?</h3>
+              <p>It is a modern native Adobe UXP plugin built for Adobe InDesign 2026. You install it once via Creative Cloud / Adobe Exchange and dock its panel inside your workspace alongside your regular InDesign panels.</p>
             </article>
           </div>
         </div>
